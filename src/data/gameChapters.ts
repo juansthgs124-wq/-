@@ -61,7 +61,9 @@ export interface RoomChapter {
   takeawayPoints: string[];
 }
 
-export const TITLE_COVER_IMAGE = '/src/assets/images/title_school_corridor_1795511093043.jpg';
+const ASSET_BASE = import.meta.env.BASE_URL;
+
+export const TITLE_COVER_IMAGE = `${ASSET_BASE}src/assets/images/title_school_corridor_1795511093043.jpg`;
 
 export const GAME_CHAPTERS: RoomChapter[] = [
   {
@@ -73,7 +75,7 @@ export const GAME_CHAPTERS: RoomChapter[] = [
     introStory:
       '자정이 넘은 시각, 방송실 철문이 갑자기 잠겼다. 모니터에서는 출처 불명의 긴급 속보들이 깜빡이고 있다. 진짜 사실을 가려내어 출입문 비밀번호 4자리를 찾아내야 한다.',
     objectiveSummary: '팩트체크 메모와 모니터 뉴스, 마이크 단서를 조사해 출입문 암호 4자리를 해제하세요.',
-    imageUrl: '/src/assets/images/room1_broadcast_studio_1795511092627.jpg',
+    imageUrl: `${ASSET_BASE}src/assets/images/room1_broadcast_studio_1795511092627.jpg`,
     imageAlt: '어두운 밤 모니터가 켜져 있는 중학교 방송실 내부',
     hints: [
       '프린터 옆 메모를 먼저 확인하면 진짜 공문서와 가짜 찌라시를 구별하는 3가지 기준을 알 수 있습니다.',
@@ -228,7 +230,7 @@ export const GAME_CHAPTERS: RoomChapter[] = [
     introStory:
       '방송실을 빠져나오자 끝없는 사물함 복도가 펼쳐진다. 바닥에 떨어진 깨진 스마트폰에서 단톡방 알림음이 끊임없이 울리고, 비상구 계단문은 굳게 잠겨 있다.',
     objectiveSummary: '바닥의 스마트폰과 열린 사물함, 복도 경고문을 조사해 비상구 암호 4자리를 알아내세요.',
-    imageUrl: '/src/assets/images/room2_dark_hallway_1795511093354.jpg',
+    imageUrl: `${ASSET_BASE}src/assets/images/room2_dark_hallway_1795511093354.jpg`,
     imageAlt: '사물함 하나가 열려 있고 바닥에 스마트폰이 빛나는 어두운 중학교 복도',
     hints: [
       '사물함 속 수첩에서 학교폭력·사이버 폭력 긴급 신고 번호(117)를 확인하세요.',
@@ -370,7 +372,7 @@ export const GAME_CHAPTERS: RoomChapter[] = [
     introStory:
       '컴퓨터실에 들어서자 서버 팬이 윙윙거리며 돌아간다. 누군가 학생들의 사진과 개인정보를 노리고 함정을 파 놓았다. 보안, AI 윤리, 저작권 3가지 관문을 모두 통과해야 문이 열린다.',
     objectiveSummary: '교사용 PC, 그래픽 태블릿, 칠판 CCL 도표를 조사해 4자리 보안 토큰을 완성하세요.',
-    imageUrl: '/src/assets/images/room3_computer_lab_1795511092532.jpg',
+    imageUrl: `${ASSET_BASE}src/assets/images/room3_computer_lab_1795511092532.jpg`,
     imageAlt: '교사용 모니터와 태블릿, 칠판, 서버 랙이 보이는 어두운 중학교 컴퓨터실',
     hints: [
       'PC(피싱 예방: 2단계 인증 -> 2), 태블릿(딥페이크 금지 -> 4), 칠판(저작권 CCL -> 07)에서 각각 숫자를 얻으세요.',
@@ -537,7 +539,7 @@ export const GAME_CHAPTERS: RoomChapter[] = [
     introStory:
       '안개 낀 교문 앞 경비실에 도착했다. 자물쇠가 채워진 철문 너머로 바깥 도로가 보인다. 마지막 2개의 디지털 시민성 테스트를 통과하고 원격 제어 콘솔을 열어 완전히 탈출하자.',
     objectiveSummary: 'CCTV 모니터와 잠긴 철문 밖 유혹을 조사해 최종 탈출 암호 4자리를 입력하세요.',
-    imageUrl: '/src/assets/images/room4_school_gate_1795511096060.jpg',
+    imageUrl: `${ASSET_BASE}src/assets/images/room4_school_gate_1795511096060.jpg`,
     imageAlt: '안개 낀 밤 잠긴 학교 철문을 비추는 경비실 내부와 원격 키패드 콘솔',
     hints: [
       'CCTV 모니터에서 표현의 자유 문제를 풀면 앞 두 자리(12)를, 철문 밖 디지털 웰빙 문제를 풀면 뒤 두 자리(00)를 얻습니다.',
